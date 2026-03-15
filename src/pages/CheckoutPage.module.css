@@ -1,0 +1,149 @@
+.page {
+  padding-bottom: 2rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+}
+
+.form {
+  max-width: 900px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.sectionTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border, #ddd);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent, #6366f1);
+}
+
+.summary {
+  padding: 1.5rem;
+  background: var(--card-bg, #f8f8f8);
+  border-radius: 12px;
+}
+
+.list {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  font-size: 0.9375rem;
+}
+
+.totals {
+  border-top: 1px solid var(--border, #eee);
+  padding-top: 1rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.25rem 0;
+  font-size: 0.9375rem;
+}
+
+.grandTotal {
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.placeOrder {
+  width: 100%;
+  margin-top: 1.25rem;
+  padding: 0.875rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--accent, #6366f1);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.placeOrder:hover {
+  opacity: 0.9;
+}
+
+.empty,
+.thankYou {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.empty h2,
+.thankYou h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.empty p,
+.thankYou p {
+  margin: 0 0 1rem;
+  color: var(--text-muted, #666);
+}
+
+.link,
+.backBtn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  color: white;
+  background: var(--accent, #6366f1);
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.link:hover,
+.backBtn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

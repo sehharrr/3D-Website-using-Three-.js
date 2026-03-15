@@ -1,0 +1,81 @@
+.page {
+  padding-bottom: 2rem;
+}
+
+.notFound {
+  text-align: center;
+  padding: 3rem;
+}
+
+.notFound button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  background: var(--accent, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.viewer {
+  position: sticky;
+  top: 1rem;
+}
+
+.info {
+  padding: 0.5rem 0;
+}
+
+.name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent, #6366f1);
+  margin: 0 0 1rem;
+}
+
+.description {
+  margin: 0 0 1.5rem;
+  line-height: 1.6;
+  color: var(--text-muted, #555);
+}
+
+.addToCart {
+  padding: 0.875rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--accent, #6366f1);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.addToCart:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .viewer {
+    position: static;
+  }
+}
